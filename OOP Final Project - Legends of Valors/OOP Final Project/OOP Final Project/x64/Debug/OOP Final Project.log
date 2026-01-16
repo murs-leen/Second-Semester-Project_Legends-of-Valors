@@ -1,0 +1,10 @@
+﻿  Area.cpp
+  Character.cpp
+  Item.cpp
+  MainGame.cpp
+D:\Study Materials\FAST NUCES'28\Semester-02\Object-Oriented-Programming\code\OOP Final Project - Legends of Valors\OOP Final Project\OOP Final Project\MainGame.cpp(14,10): warning C4101: 'nm': unreferenced local variable
+  Game.cpp
+  Player.cpp
+  Shop.cpp
+  Generating Code...
+  OOP Final Project.vcxproj -> D:\Study Materials\FAST NUCES'28\Semester-02\Object-Oriented-Programming\code\OOP Final Project - Legends of Valors\OOP Final Project\x64\Debug\OOP Final Project.exe
